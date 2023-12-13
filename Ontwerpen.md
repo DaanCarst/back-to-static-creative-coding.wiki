@@ -1,3 +1,5 @@
+# Spike 1
+
 ## Roulette
 
 ![](https://cdn.discordapp.com/attachments/793090681010257933/1181894739604275200/Screenshot_2023-12-06_104709.jpg?ex=6582b840&is=65704340&hm=f3f8f55d8bbb5fce732d0351126179263fad93815529d0e320d96a748c413e16&)<br>
@@ -19,3 +21,10 @@ Vervolgens ben ik begonnen met het maken van wat schetsen van de achtergrond die
 ### Snelle Breakdown schets
 Hierna heb ik van de schets die mij het best leek een snelle breakdown schets gemaakt waarin ik laat zien hoe ik denk deze toggle te kunnen maken met HTML en hoe ik denk de achtergrond zou kunnen veranderen in CSS.<br>
 ![](https://media.discordapp.net/attachments/793090681010257933/1182621614215548979/IMG_3923.jpg?ex=65855d34&is=6572e834&hm=c5dcb6f2772597fe4f8c3bc32cbe74ccb1090a9f8a8be8b1be90d9bda3967c81&=&format=webp&width=735&height=670)
+
+# Spike 2
+![](https://cdn.discordapp.com/attachments/793090681010257933/1184185395290836992/Screenshot_2023-12-12_182921.png?ex=658b0d97&is=65789897&hm=79a68b7452d570f5458fdc82a312a61a3c613636fbdb36bdf9969ddd07a53c3c&)
+
+![](https://cdn.discordapp.com/attachments/793090681010257933/1184476984454172673/IMG_3951.jpg?ex=658c1d27&is=6579a827&hm=56a33d1a8162a7734531656297335d7498ee6bd2fba68bdac0fbadeaf4dc257b&)
+
+![](https://cdn.discordapp.com/attachments/793090681010257933/1184476985095893103/IMG_3950.jpg?ex=658c1d27&is=6579a827&hm=67c31428cb29ed5a02d0bf5faa30fe2130419cd217364fa7877924193858390a&)
