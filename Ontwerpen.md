@@ -30,6 +30,7 @@ Hierna heb ik van de schets die mij het best leek een snelle breakdown schets ge
 ![](https://cdn.discordapp.com/attachments/793090681010257933/1184476985095893103/IMG_3950.jpg?ex=658c1d27&is=6579a827&hm=67c31428cb29ed5a02d0bf5faa30fe2130419cd217364fa7877924193858390a&)
 
 # Spike 3 
+Bizarre blur gradiant atmosphere
 ![](https://cdn.discordapp.com/attachments/793090681010257933/1186968885342261278/Screenshot_2023-12-20_104958.jpg?ex=65952deb&is=6582b8eb&hm=29d1c0a366542a7b97df4d1443bed6a898c2d213ceba1a8de29f6d4c8e13aab0&)
 
 https://codepen.io/DaanCarstens/pen/gOEYXLv
