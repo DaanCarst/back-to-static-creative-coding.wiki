@@ -33,4 +33,6 @@ Hierna heb ik van de schets die mij het best leek een snelle breakdown schets ge
 Bizarre blur gradiant atmosphere
 ![](https://cdn.discordapp.com/attachments/793090681010257933/1186968885342261278/Screenshot_2023-12-20_104958.jpg?ex=65952deb&is=6582b8eb&hm=29d1c0a366542a7b97df4d1443bed6a898c2d213ceba1a8de29f6d4c8e13aab0&)
 
+![](https://cdn.discordapp.com/attachments/793090681010257933/1186982918246125638/IMG_3973.jpg?ex=65953afc&is=6582c5fc&hm=f401f3f0a10613ec57bacfeed79e69ad141952d42ea03bf50b86527a1c822a0f&)
+
 https://codepen.io/DaanCarstens/pen/gOEYXLv
